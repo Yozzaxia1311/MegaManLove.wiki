@@ -7,7 +7,7 @@ Down | Down | D-pad down
 Left | Left | D-pad left
 Right | Right | D-pad right
 Z | Jump | A button
-X | Shoot | B Button
+X | Shoot | B button
 C | Slide | N/A
 Enter (or Return) | Start | Start button
 R-Shift | Select | Select button
