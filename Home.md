@@ -9,4 +9,4 @@ To run the engine, use [Love2D 11.3](https://love2d.org/). An IDE doesn't really
 ![The engine's disclaimer screen](https://raw.githubusercontent.com/Yozzaxia1311/MegaManLove/wikires/start.jpg)
 
 ## What do I do now?
-You can browse through the wiki manually, but if you're "Getting Started" like this page expects, then I recommend [learning the basic controls here!](https://github.com/Yozzaxia1311/MegaManLove/wiki/Getting-Used-to-the-Controls)
+You can browse through the wiki manually, but if you're getting started, I recommend [learning the basic controls here!](https://github.com/Yozzaxia1311/MegaManLove/wiki/Getting-Used-to-the-Controls)
