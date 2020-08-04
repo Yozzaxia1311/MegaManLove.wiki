@@ -20,7 +20,7 @@ Key(s) | Action
 R-Alt/L-Alt + Enter (or Return) | Toggle fullscreen mode
 1-9 | Resizes the window using game screen size * the number pressed
 Escape | Rebind controls. This action only applies to the disclaimer state
-Tilda (~) | Toggle the in-game console
+Tilde (~) | Toggle the in-game console
 
 ***
 
