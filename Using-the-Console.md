@@ -9,8 +9,8 @@ Name | Arguments | Usage | Is a cheat | Example
 `findcmd` | N/A | Gives a list of all commands | No | Use name
 `findcvar` | N/A | Gives a list of all console variables | No | Use name
 `help` | Command name | Gives info about command | No | `help findcmd`
-`exec` | Path of `.cfg` executable (don't include extension) | Runs commands from an external `.cfg` file | No | `echo assets/test`
-`runlua` | Path of `.lua` file (don't include extension) | Runs Lua from an external file | Yes | `runlua assets/test`
+`exec` | Path of `.cfg` executable (don't include extension) | Runs commands from an external `.cfg` file | No | `echo assets/testcfg`
+`runlua` | Path of `.lua` file (don't include extension) | Runs Lua from an external `.lua` file | Yes | `runlua assets/testlua`
 `echo` | What to print | Prints to the console | No | `echo hello world!`
 `clear` | N/A | Clears the console | No | Use name
 `alias` | Command name, alias | Alias a command | No | `alias echo findcmd`
@@ -26,8 +26,13 @@ Name | Arguments | Usage | Is a cheat | Example
 `checkpoint` | Checkpoint name | Sets the checkpoint | Yes | `checkpoint boss`
 `getpos` | N/A | Gives the main player's position | No | Use name
 `give` | Global object index, optional parameters | Spawns an object. `playerx`/`y` allows for offseting numbers by the main player's coords | Yes | `give health playerx,-32 playery` (`playerx,-32` is the difference of main player's x coord and -32)
+`hurt` | Damage (negative numbers heal) | Hurts all players | Yes | `hurt 5`, `hurt -10`
 `kill` | N/A | Kills all players | No | Use name
-`help` | Command name | Gives info about command | No | `help findcmd`
-`help` | Command name | Gives info about command | No | `help findcmd`
-`help` | Command name | Gives info about command | No | `help findcmd`
-`help` | Command name | Gives info about command | No | `help findcmd`
+`grav` | Gravity multiplier | Sets the gravity multiplier of all players | Yes | `grav 0.5`
+`flip` | N/A | Flips the gravity of all players | Yes | Use name
+`recs` | N/A | Gives a list of all recordings | No | Use name
+`rec` | N/A | Starts recording after the next state is set | No | Use name
+`recend` | N/A | Ends an on-going recording | No | Use name
+`recsave` | Save name (don't include extension) | Saves `.rd` recording file | No | `recsave testrec`
+`recopen` | Path of `.rd` record (don't include extension) | Runs a recording from an external `.rd` file | No | `recopen testrec`
+`recdel` | Path of `.rd` record (don't include extension) | Deletes external `.rd` file | No | `rec del testrec`
