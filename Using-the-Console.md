@@ -2,8 +2,9 @@ Pressing the tilde key will present you this engine's most useful debugging tool
 
 ![The console.](https://raw.githubusercontent.com/Yozzaxia1311/MegaManLove/wikires/console.jpg)
 
-In the console, you can type and execute commands with user-provided parameters, as well as set console variables. It's important to note that `assets/autoexec.cfg` is ran automatically when the game starts.
+In the console, you can type and execute commands with user-provided parameters, as well as set console variables.
 ### Commands
+Note: `assets/autoexec.cfg` is ran automatically when the game starts.
 Name | Arguments | Usage | Is a cheat | Example
 ---- | ---- | ---- | ---- | ----
 `findcmd` | N/A | Gives a list of all commands | No | Use name
@@ -39,6 +40,7 @@ Name | Arguments | Usage | Is a cheat | Example
 `lockcheats` | N/A | Sets the value of `cheats` to `0`, and flags it as `cheat` | No | `rec del testrec`
 
 ### Console variables
+Note: when setting a console variable, the first argument is the name of the variable, and the second argument is what the variable will be set to.
 Name | Type | Default value | Cheat | Usage
 ---- | ---- | ---- | ---- | ----
 `cheats` | Number | `0` | No (by default) | Enables cheats if set to `1`
@@ -54,6 +56,6 @@ Name | Type | Default value | Cheat | Usage
 `etanks` | Number | `0` | Yes | Number of Energy Tanks
 `wtanks` | Number | `0` | Yes | Number of Weapon Tanks
 `diff` | String | `normal` | Yes | Sets difficulty (Example: `easy`, `normal`, `hard`)
-`players` | String | `mega,proto,bass,roll` | Yes | Sets players 1-`maxPlayerCount` using comma-seperated values (no spaces)
+`players` | String | `mega,proto,bass,roll` | Yes | Sets players 1-`maxPlayerCount` using comma-seperated values (no spaces). Putting in `old` uses the old value. If stopping assignments mid-way through, the unfilled variables will use the old value
 `inv` | Number | `0` | Yes | Enables invincibility if set to `1`
 `noclip` | Number | `0` | Yes | Enables no-clip mode if set to `1`
