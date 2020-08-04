@@ -1,3 +1,4 @@
+# Welcome to the Mega Man Love wiki!
 Have you ever looked at this engine and wonder why basically nothing is documented? Fear not, for this wiki will tell you everything you need to know when creating a game with the Mega Man Love engine!-- There are a few exceptions, though. This wiki expects that you're already experienced in [Lua](http://www.lua.org/home.html), [Love2D](https://love2d.org/), and of course, [Mega Man](http://megaman.capcom.com/smmlc.html).
 ***
 ## Where do I start?
