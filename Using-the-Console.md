@@ -53,8 +53,8 @@ Name | Type | Default value | Cheat | Usage
 `showentitycount` | Number | `0` | Yes | Overlays entity count if set to `1`
 `infinitelives` | Number | `0` | Yes | Enables infinite lives if set to `1`
 `lives` | Number | `2` (gets set to `3` if on easy mode) | Yes | Number of lives
-`etanks` | Number | `0` | Yes | Number of Energy Tanks
-`wtanks` | Number | `0` | Yes | Number of Weapon Tanks
+`etanks` | Number | `0` | Yes | Number of Energy Tanks in possession
+`wtanks` | Number | `0` | Yes | Number of Weapon Tanks in possession
 `diff` | String | `normal` | Yes | Sets difficulty (Example: `easy`, `normal`, `hard`)
 `players` | String | `mega,proto,bass,roll` | Yes | Sets players 1-`maxPlayerCount` using comma-seperated values (no spaces). Putting in `old` uses the old value. If stopping assignments mid-way through, the unfilled variables will use the old value
 `inv` | Number | `0` | Yes | Enables invincibility if set to `1`
