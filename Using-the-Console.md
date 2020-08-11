@@ -17,6 +17,7 @@ Name | Arguments | Usage | Is a cheat | Example
 `alias` | Command name, alias | Alias a command | No | `alias echo findcmd`
 `wait` | Optional wait time in frames (default is 1) | Delays console execute | No | `wait`, `wait 100`
 `opendir` | N/A | Opens the save directory | No | Use name
+`setskin` | Player number, Path of directory or `.zip` file (don't include extension) | Sets the skin of a player | Yes | `setskin 1 assets/players/megaMan`
 `reset` | N/A | Resets the game | No | Use name
 `quit` | N/A | Quits the game | No | Use name
 `defbinds` | N/A | Sets player input back to default | No | Use name
@@ -56,6 +57,5 @@ Name | Type | Default value | Cheat | Usage
 `etanks` | Number | `0` | Yes | Number of Energy Tanks in possession
 `wtanks` | Number | `0` | Yes | Number of Weapon Tanks in possession
 `diff` | String | `normal` | Yes | Sets difficulty (Example: `easy`, `normal`, `hard`)
-`players` | String | `mega,proto,bass,roll` | Yes | Sets players 1-`maxPlayerCount` using comma-seperated values (no spaces). Putting in `old` uses the old value. If stopping assignments mid-way through, the unfilled variables will use the old value
 `inv` | Number | `0` | Yes | Enables invincibility if set to `1`
 `noclip` | Number | `0` | Yes | Enables no-clip mode if set to `1`
