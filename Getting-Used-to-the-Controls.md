@@ -27,4 +27,4 @@ Ctrl + R | Begin recording | Yes
 Backspace | End recording | No
 ***
 
-The disclaimer doesn't mention the console key or any of the cheat keys, which are for debugging purposes ([Learn more here](https://github.com/Yozzaxia1311/MegaManLove/wiki/Using-the-Console)). With these controls in mind, navigation should be self-explanatory.
+The disclaimer doesn't mention the console key or any of the cheat keys, which are for debugging purposes ([Learn more here](https://github.com/Yozzaxia1311/MegaManLove/wiki/Using-the-Console)). With these controls in mind, navigation should be simple.
