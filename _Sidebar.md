@@ -1,8 +1,8 @@
 ### Starting
 [[Home]]
 
-[[Getting-Used-to-the-Controls]]
+[[Getting Used to the Controls]]
 
-[[Using-the-Console]]
+[[Using the Console]]
 
-[[Basic-Configuring]]
+[[Basic Configuring]]
