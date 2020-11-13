@@ -22,7 +22,7 @@ Some notes:
 
 * `globals.checkpoint` is changed within the game's internals. If you want to override it, set `globals.overrideCheckpoint`.
 * `globals.lifeSegments` determines the player's health when spawning in. One segment is 4 health.
-* `globals.playerCount` is the number of players that are playing. Again not related to lives.
+* `globals.playerCount` is the number of players that are playing. Again, not related to lives.
 
 ### Console globals
 But where's all the _really_ important stuff? They're inside the console. Why? So they can be manipulated easily in-game for debugging. Check out [[Using the Console]] for more information.
