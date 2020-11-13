@@ -25,4 +25,4 @@ Some notes:
 * `globals.playerCount` is the number of players that are playing. Again not related to lives.
 
 ### Console globals
-But where's all the _really_ important stuff? They're inside the console. Why? So they can be manipulated easily in-game for debugging. Check out [[Using the Console]] for more information
+But where's all the _really_ important stuff? They're inside the console. Why? So they can be manipulated easily in-game for debugging. Check out [[Using the Console]] for more information.
