@@ -37,8 +37,8 @@ Name | Arguments | Usage | Is a cheat | Example
 `recend` | N/A | Ends an on-going recording | No | Use name
 `recsave` | Save name (don't include extension) | Saves `.rd` recording file | No | `recsave testrec`
 `recopen` | Path of `.rd` record (don't include extension) | Runs a recording from an external `.rd` file | No | `recopen testrec`
-`recdel` | Path of `.rd` record (don't include extension) | Deletes external `.rd` file | No | `rec del testrec`
-`lockcheats` | N/A | Sets the value of `cheats` to `0`, and flags it as `cheat` | No | `rec del testrec`
+`recdel` | Path of `.rd` record (don't include extension) | Deletes external `.rd` file | No | `recdel testrec`
+`lockcheats` | N/A | Sets the value of `cheats` to `0`, and flags it as `cheat` | No | Use name
 
 ### Console variables
 Note: when setting a console variable, the first argument is the name of the variable, and the second argument is what the variable will be set to.
