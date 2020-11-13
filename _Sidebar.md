@@ -3,6 +3,6 @@
 
 [[Getting Used to the Controls]]
 
-[[Using the Console]]
-
 [[Basic Configuring]]
+
+[[Using the Console]]
