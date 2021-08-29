@@ -17,7 +17,7 @@ Name | Arguments | Usage | Is a cheat | Example
 `alias` | Command name, alias | Alias a command | No | `alias echo findcmd`
 `wait` | Optional wait time in frames (default is 1) | Delays console execute | No | `wait`, `wait 100`
 `opendir` | N/A | Opens the save directory | No | Use name
-`setskin` | Path of directory, Optional player number | Sets the skin of a player, or all players if the seconds arg is omitted | Yes | `setskin assets/players/megaMan`
+`setskin` | Path of directory, Optional player number | Sets the skin of a player, or all players if the seconds arg is omitted | Yes | `setskin assets/players/megaMan`, `setskin assets/players/megaMan 1`
 `reset` | N/A | Resets the game | No | Use name
 `quit` | N/A | Quits the game | No | Use name
 `defbinds` | N/A | Sets player input back to default | No | Use name
