@@ -7,6 +7,6 @@
 
 [[Using the Console]]
 
-### Creating a Mega Man Game
+### Adding Content
 
 [[Making a New State or Stage]]
