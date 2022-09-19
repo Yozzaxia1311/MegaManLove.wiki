@@ -36,7 +36,7 @@ Name | Arguments | Usage | Is a cheat | Example
 `rec` | N/A | Starts recording after the next state is set | Yes | Use name
 `recend` | N/A | Ends an on-going recording | No | Use name
 `recsave` | Save name (don't include extension) | Saves `.rd` recording file | No | `recsave testrec`
-`recopen` | Path of `.rd` record (don't include extension) | Runs a recording from an external `.rd` file | No | `recopen testrec`
+`recopen` | Path of `.rd` record (don't include extension) | Runs a recording from an external `.rd` file | Yes | `recopen testrec`
 `recdel` | Path of `.rd` record (don't include extension) | Deletes external `.rd` file | No | `recdel testrec`
 `lockcheats` | N/A | Sets the value of `cheats` to `0`, and flags it as `cheat` | No | Use name
 
